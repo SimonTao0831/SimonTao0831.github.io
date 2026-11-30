@@ -1,8 +1,11 @@
+const headerTemplateUrl = new URL("header.html", document.baseURI);
+headerTemplateUrl.search = new URL(document.currentScript.src).search;
+
 document.addEventListener("DOMContentLoaded", async () => {
     const placeholder = document.getElementById("header-placeholder");
 
     try {
-        const response = await fetch("header.html");
+        const response = await fetch(headerTemplateUrl);
         if (!response.ok) {
             throw new Error("Failed to load header.");
         }
