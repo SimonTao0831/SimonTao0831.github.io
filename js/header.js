@@ -1,19 +1,21 @@
-// header.js
-document.addEventListener("DOMContentLoaded", function () {
-    const headerPlaceholder = document.getElementById("header-placeholder");
+document.addEventListener("DOMContentLoaded", async () => {
+    const placeholder = document.getElementById("header-placeholder");
 
-    fetch("header.html")
-        .then(response => {
-            if (!response.ok) {
-                throw new Error("Failed to load header.");
+    try {
+        const response = await fetch("header.html");
+        if (!response.ok) {
+            throw new Error("Failed to load header.");
+        }
+
+        placeholder.innerHTML = await response.text();
+        const currentPath = new URL(window.location.href).pathname.replace(/\/$/, "/index.html");
+
+        for (const link of placeholder.querySelectorAll("nav a")) {
+            if (new URL(link.href).pathname === currentPath) {
+                link.setAttribute("aria-current", "page");
             }
-            return response.text();
-        })
-        .then(html => {
-            headerPlaceholder.innerHTML = html;
-        })
-        .catch(error => {
-            console.error(error);
-        });
+        }
+    } catch (error) {
+        console.error(error);
+    }
 });
-

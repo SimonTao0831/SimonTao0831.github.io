@@ -24,225 +24,281 @@
 <body>
     <div id="header-placeholder"></div>
 
-    <!-- Main gallery content -->
-    <main class="gallery">
-        <h1>Gallery</h1>
+    <main class="page-content gallery">
+        <a class="album-back" href="#all-albums" hidden>Back to albums</a>
+        <h1 class="page-title" tabindex="-1">Gallery</h1>
+        <ul class="album-grid" id="all-albums" aria-label="Travel photo albums" hidden></ul>
 
-        <h2 class="row-title">Arizona, U.S.</h2>
-        <section class="gallery-item">
-            <img src="img/gallery/Arizona/1.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Arizona/2.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Arizona/3.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Arizona/4.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Arizona/5.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Arizona/6.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-
-        <h2 class="row-title">Georgia, U.S.</h2>
-        <section class="gallery-item">
-            <img src="img/gallery/Georgia/1.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Georgia/2.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Georgia/3.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Georgia/4.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Georgia/5.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Georgia/6.jpg" class="gallery-img" onclick="openModal(this)">
+        <section class="gallery-location" id="album-arizona">
+            <h2>Arizona, U.S.</h2>
+            <div class="gallery-grid">
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Arizona, U.S. · Photo 1">
+                    <img src="img/gallery-thumbnails/Arizona/1.webp" data-full-src="img/gallery/Arizona/1.jpg" alt="Arizona, U.S. · Photo 1" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Arizona, U.S. · Photo 2">
+                    <img src="img/gallery-thumbnails/Arizona/2.webp" data-full-src="img/gallery/Arizona/2.jpg" alt="Arizona, U.S. · Photo 2" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Arizona, U.S. · Photo 3">
+                    <img src="img/gallery-thumbnails/Arizona/3.webp" data-full-src="img/gallery/Arizona/3.jpg" alt="Arizona, U.S. · Photo 3" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Arizona, U.S. · Photo 4">
+                    <img src="img/gallery-thumbnails/Arizona/4.webp" data-full-src="img/gallery/Arizona/4.jpg" alt="Arizona, U.S. · Photo 4" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Arizona, U.S. · Photo 5">
+                    <img src="img/gallery-thumbnails/Arizona/5.webp" data-full-src="img/gallery/Arizona/5.jpg" alt="Arizona, U.S. · Photo 5" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Arizona, U.S. · Photo 6">
+                    <img src="img/gallery-thumbnails/Arizona/6.webp" data-full-src="img/gallery/Arizona/6.jpg" alt="Arizona, U.S. · Photo 6" loading="lazy" decoding="async">
+                </button>
+            </div>
         </section>
 
-        <h2 class="row-title">Bandar Seri Begawan, Brunei</h2>
-        <section class="gallery-item">
-            <img src="img/gallery/Brunei/1.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Brunei/2.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Brunei/3.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-
-        <h2 class="row-title">Semporna, Malaysia</h2>
-        <section class="gallery-item">
-            <img src="img/gallery/Semporna/1.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Semporna/2.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Semporna/3.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Semporna/4.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Semporna/5.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Semporna/6.jpg" class="gallery-img" onclick="openModal(this)">
+        <section class="gallery-location" id="album-georgia">
+            <h2>Georgia, U.S.</h2>
+            <div class="gallery-grid">
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Georgia, U.S. · Photo 1">
+                    <img src="img/gallery-thumbnails/Georgia/1.webp" data-full-src="img/gallery/Georgia/1.jpg" alt="Georgia, U.S. · Photo 1" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Georgia, U.S. · Photo 2">
+                    <img src="img/gallery-thumbnails/Georgia/2.webp" data-full-src="img/gallery/Georgia/2.jpg" alt="Georgia, U.S. · Photo 2" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Georgia, U.S. · Photo 3">
+                    <img src="img/gallery-thumbnails/Georgia/3.webp" data-full-src="img/gallery/Georgia/3.jpg" alt="Georgia, U.S. · Photo 3" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Georgia, U.S. · Photo 4">
+                    <img src="img/gallery-thumbnails/Georgia/4.webp" data-full-src="img/gallery/Georgia/4.jpg" alt="Georgia, U.S. · Photo 4" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Georgia, U.S. · Photo 5">
+                    <img src="img/gallery-thumbnails/Georgia/5.webp" data-full-src="img/gallery/Georgia/5.jpg" alt="Georgia, U.S. · Photo 5" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Georgia, U.S. · Photo 6">
+                    <img src="img/gallery-thumbnails/Georgia/6.webp" data-full-src="img/gallery/Georgia/6.jpg" alt="Georgia, U.S. · Photo 6" loading="lazy" decoding="async">
+                </button>
+            </div>
         </section>
 
-        <h2 class="row-title">Hongkong, China</h2>
-        <section class="gallery-item">
-            <img src="img/gallery/Hongkong/1.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Hongkong/2.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Hongkong/3.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-
-        <h2 class="row-title">Mellbourne, Australia</h2>
-        <section class="gallery-item">
-            <img src="img/gallery/Mellbourne/1.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Mellbourne/2.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Mellbourne/3.jpg" class="gallery-img" onclick="openModal(this)">
+        <section class="gallery-location" id="album-bandar-seri-begawan">
+            <h2>Bandar Seri Begawan, Brunei</h2>
+            <div class="gallery-grid">
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Bandar Seri Begawan, Brunei · Photo 1">
+                    <img src="img/gallery-thumbnails/Brunei/1.webp" data-full-src="img/gallery/Brunei/1.jpg" alt="Bandar Seri Begawan, Brunei · Photo 1" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Bandar Seri Begawan, Brunei · Photo 2">
+                    <img src="img/gallery-thumbnails/Brunei/2.webp" data-full-src="img/gallery/Brunei/2.jpg" alt="Bandar Seri Begawan, Brunei · Photo 2" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Bandar Seri Begawan, Brunei · Photo 3">
+                    <img src="img/gallery-thumbnails/Brunei/3.webp" data-full-src="img/gallery/Brunei/3.jpg" alt="Bandar Seri Begawan, Brunei · Photo 3" loading="lazy" decoding="async">
+                </button>
+            </div>
         </section>
 
-        <h2 class="row-title">Chiang Mai, Thailand</h2>
-        <section class="gallery-item">
-            <img src="img/gallery/ChiangMai/1.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/ChiangMai/2.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/ChiangMai/3.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-
-        <h2 class="row-title">Bali island, Indonesia</h2>
-        <section class="gallery-item">
-            <img src="img/gallery/Bali/1.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Bali/2.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Bali/3.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Bali/5.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Bali/4.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Bali/6.jpg" class="gallery-img" onclick="openModal(this)">
+        <section class="gallery-location" id="album-semporna">
+            <h2>Semporna, Malaysia</h2>
+            <div class="gallery-grid">
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Semporna, Malaysia · Photo 1">
+                    <img src="img/gallery-thumbnails/Semporna/1.webp" data-full-src="img/gallery/Semporna/1.jpg" alt="Semporna, Malaysia · Photo 1" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Semporna, Malaysia · Photo 2">
+                    <img src="img/gallery-thumbnails/Semporna/2.webp" data-album-cover data-full-src="img/gallery/Semporna/2.jpg" alt="Semporna, Malaysia · Photo 2" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Semporna, Malaysia · Photo 3">
+                    <img src="img/gallery-thumbnails/Semporna/3.webp" data-full-src="img/gallery/Semporna/3.jpg" alt="Semporna, Malaysia · Photo 3" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Semporna, Malaysia · Photo 4">
+                    <img src="img/gallery-thumbnails/Semporna/4.webp" data-full-src="img/gallery/Semporna/4.jpg" alt="Semporna, Malaysia · Photo 4" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Semporna, Malaysia · Photo 5">
+                    <img src="img/gallery-thumbnails/Semporna/5.webp" data-full-src="img/gallery/Semporna/5.jpg" alt="Semporna, Malaysia · Photo 5" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Semporna, Malaysia · Photo 6">
+                    <img src="img/gallery-thumbnails/Semporna/6.webp" data-full-src="img/gallery/Semporna/6.jpg" alt="Semporna, Malaysia · Photo 6" loading="lazy" decoding="async">
+                </button>
+            </div>
         </section>
 
-        <h2 class="row-title">Singapore, Singapore</h2>
-        <section class="gallery-item">
-            <img src="img/gallery/Singapore/1.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Singapore/2.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Singapore/3.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Singapore/4.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Singapore/5.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Singapore/6.jpg" class="gallery-img" onclick="openModal(this)">
+        <section class="gallery-location" id="album-hong-kong">
+            <h2>Hong Kong, China</h2>
+            <div class="gallery-grid">
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Hong Kong, China · Photo 1">
+                    <img src="img/gallery-thumbnails/Hongkong/1.webp" data-full-src="img/gallery/Hongkong/1.jpg" alt="Hong Kong, China · Photo 1" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Hong Kong, China · Photo 2">
+                    <img src="img/gallery-thumbnails/Hongkong/2.webp" data-album-cover data-full-src="img/gallery/Hongkong/2.jpg" alt="Hong Kong, China · Photo 2" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Hong Kong, China · Photo 3">
+                    <img src="img/gallery-thumbnails/Hongkong/3.webp" data-full-src="img/gallery/Hongkong/3.jpg" alt="Hong Kong, China · Photo 3" loading="lazy" decoding="async">
+                </button>
+            </div>
         </section>
 
-        <h2 class="row-title">Xiamen, China</h2>
-        <section class="gallery-item">
-            <img src="img/gallery/Xiamen/1.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Xiamen/2.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Xiamen/3.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-
-        <h2 class="row-title">Tianjin, China</h2>
-        <section class="gallery-item">
-            <img src="img/gallery/Tianjin/1.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Tianjin/2.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Tianjin/3.jpg" class="gallery-img" onclick="openModal(this)">
+        <section class="gallery-location" id="album-melbourne">
+            <h2>Melbourne, Australia</h2>
+            <div class="gallery-grid">
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Melbourne, Australia · Photo 1">
+                    <img src="img/gallery-thumbnails/Mellbourne/1.webp" data-full-src="img/gallery/Mellbourne/1.jpg" alt="Melbourne, Australia · Photo 1" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Melbourne, Australia · Photo 2">
+                    <img src="img/gallery-thumbnails/Mellbourne/2.webp" data-full-src="img/gallery/Mellbourne/2.jpg" alt="Melbourne, Australia · Photo 2" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Melbourne, Australia · Photo 3">
+                    <img src="img/gallery-thumbnails/Mellbourne/3.webp" data-album-cover data-full-src="img/gallery/Mellbourne/3.jpg" alt="Melbourne, Australia · Photo 3" loading="lazy" decoding="async">
+                </button>
+            </div>
         </section>
 
-        <h2 class="row-title">Jinan, China</h2>
-        <section class="gallery-item">
-            <img src="img/gallery/Jinan/1.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Jinan/2.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Jinan/3.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Jinan/4.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Jinan/5.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Jinan/6.jpg" class="gallery-img" onclick="openModal(this)">
+        <section class="gallery-location" id="album-chiang-mai">
+            <h2>Chiang Mai, Thailand</h2>
+            <div class="gallery-grid">
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Chiang Mai, Thailand · Photo 1">
+                    <img src="img/gallery-thumbnails/ChiangMai/1.webp" data-full-src="img/gallery/ChiangMai/1.jpg" alt="Chiang Mai, Thailand · Photo 1" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Chiang Mai, Thailand · Photo 2">
+                    <img src="img/gallery-thumbnails/ChiangMai/2.webp" data-album-cover data-full-src="img/gallery/ChiangMai/2.jpg" alt="Chiang Mai, Thailand · Photo 2" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Chiang Mai, Thailand · Photo 3">
+                    <img src="img/gallery-thumbnails/ChiangMai/3.webp" data-full-src="img/gallery/ChiangMai/3.jpg" alt="Chiang Mai, Thailand · Photo 3" loading="lazy" decoding="async">
+                </button>
+            </div>
         </section>
 
-        <h2 class="row-title">Tibet, China</h2>
-        <section class="gallery-item">
-            <img src="img/gallery/Tibet/1.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Tibet/2.jpg" class="gallery-img" onclick="openModal(this)">
-        </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Tibet/3.jpeg" class="gallery-img" onclick="openModal(this)">
+        <section class="gallery-location" id="album-bali">
+            <h2>Bali, Indonesia</h2>
+            <div class="gallery-grid">
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Bali, Indonesia · Photo 1">
+                    <img src="img/gallery-thumbnails/Bali/1.webp" data-full-src="img/gallery/Bali/1.jpg" alt="Bali, Indonesia · Photo 1" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Bali, Indonesia · Photo 2">
+                    <img src="img/gallery-thumbnails/Bali/2.webp" data-album-cover data-full-src="img/gallery/Bali/2.jpg" alt="Bali, Indonesia · Photo 2" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Bali, Indonesia · Photo 3">
+                    <img src="img/gallery-thumbnails/Bali/3.webp" data-full-src="img/gallery/Bali/3.jpg" alt="Bali, Indonesia · Photo 3" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Bali, Indonesia · Photo 4">
+                    <img src="img/gallery-thumbnails/Bali/5.webp" data-full-src="img/gallery/Bali/5.jpg" alt="Bali, Indonesia · Photo 4" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Bali, Indonesia · Photo 5">
+                    <img src="img/gallery-thumbnails/Bali/4.webp" data-full-src="img/gallery/Bali/4.jpg" alt="Bali, Indonesia · Photo 5" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Bali, Indonesia · Photo 6">
+                    <img src="img/gallery-thumbnails/Bali/6.webp" data-full-src="img/gallery/Bali/6.jpg" alt="Bali, Indonesia · Photo 6" loading="lazy" decoding="async">
+                </button>
+            </div>
         </section>
 
-        <h2 class="row-title">Maanshan, China</h2>
-        <section class="gallery-item">
-            <img src="img/gallery/Maanshan/1.jpg" class="gallery-img" onclick="openModal(this)">
+        <section class="gallery-location" id="album-singapore">
+            <h2>Singapore, Singapore</h2>
+            <div class="gallery-grid">
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Singapore, Singapore · Photo 1">
+                    <img src="img/gallery-thumbnails/Singapore/1.webp" data-full-src="img/gallery/Singapore/1.jpg" alt="Singapore, Singapore · Photo 1" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Singapore, Singapore · Photo 2">
+                    <img src="img/gallery-thumbnails/Singapore/2.webp" data-full-src="img/gallery/Singapore/2.jpg" alt="Singapore, Singapore · Photo 2" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Singapore, Singapore · Photo 3">
+                    <img src="img/gallery-thumbnails/Singapore/3.webp" data-full-src="img/gallery/Singapore/3.jpg" alt="Singapore, Singapore · Photo 3" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Singapore, Singapore · Photo 4">
+                    <img src="img/gallery-thumbnails/Singapore/4.webp" data-full-src="img/gallery/Singapore/4.jpg" alt="Singapore, Singapore · Photo 4" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Singapore, Singapore · Photo 5">
+                    <img src="img/gallery-thumbnails/Singapore/5.webp" data-album-cover data-full-src="img/gallery/Singapore/5.jpg" alt="Singapore, Singapore · Photo 5" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Singapore, Singapore · Photo 6">
+                    <img src="img/gallery-thumbnails/Singapore/6.webp" data-full-src="img/gallery/Singapore/6.jpg" alt="Singapore, Singapore · Photo 6" loading="lazy" decoding="async">
+                </button>
+            </div>
         </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Maanshan/2.jpg" class="gallery-img" onclick="openModal(this)">
+
+        <section class="gallery-location" id="album-xiamen">
+            <h2>Xiamen, China</h2>
+            <div class="gallery-grid">
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Xiamen, China · Photo 1">
+                    <img src="img/gallery-thumbnails/Xiamen/1.webp" data-full-src="img/gallery/Xiamen/1.jpg" alt="Xiamen, China · Photo 1" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Xiamen, China · Photo 2">
+                    <img src="img/gallery-thumbnails/Xiamen/2.webp" data-full-src="img/gallery/Xiamen/2.jpg" alt="Xiamen, China · Photo 2" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Xiamen, China · Photo 3">
+                    <img src="img/gallery-thumbnails/Xiamen/3.webp" data-full-src="img/gallery/Xiamen/3.jpg" alt="Xiamen, China · Photo 3" loading="lazy" decoding="async">
+                </button>
+            </div>
         </section>
-        <section class="gallery-item">
-            <img src="img/gallery/Maanshan/3.jpg" class="gallery-img" onclick="openModal(this)">
+
+        <section class="gallery-location" id="album-tianjin">
+            <h2>Tianjin, China</h2>
+            <div class="gallery-grid">
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Tianjin, China · Photo 1">
+                    <img src="img/gallery-thumbnails/Tianjin/1.webp" data-full-src="img/gallery/Tianjin/1.jpg" alt="Tianjin, China · Photo 1" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Tianjin, China · Photo 2">
+                    <img src="img/gallery-thumbnails/Tianjin/2.webp" data-album-cover data-full-src="img/gallery/Tianjin/2.jpg" alt="Tianjin, China · Photo 2" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Tianjin, China · Photo 3">
+                    <img src="img/gallery-thumbnails/Tianjin/3.webp" data-full-src="img/gallery/Tianjin/3.jpg" alt="Tianjin, China · Photo 3" loading="lazy" decoding="async">
+                </button>
+            </div>
+        </section>
+
+        <section class="gallery-location" id="album-jinan">
+            <h2>Jinan, China</h2>
+            <div class="gallery-grid">
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Jinan, China · Photo 1">
+                    <img src="img/gallery-thumbnails/Jinan/1.webp" data-full-src="img/gallery/Jinan/1.jpg" alt="Jinan, China · Photo 1" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Jinan, China · Photo 2">
+                    <img src="img/gallery-thumbnails/Jinan/2.webp" data-full-src="img/gallery/Jinan/2.jpg" alt="Jinan, China · Photo 2" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Jinan, China · Photo 3">
+                    <img src="img/gallery-thumbnails/Jinan/3.webp" data-full-src="img/gallery/Jinan/3.jpg" alt="Jinan, China · Photo 3" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Jinan, China · Photo 4">
+                    <img src="img/gallery-thumbnails/Jinan/4.webp" data-album-cover data-full-src="img/gallery/Jinan/4.jpg" alt="Jinan, China · Photo 4" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Jinan, China · Photo 5">
+                    <img src="img/gallery-thumbnails/Jinan/5.webp" data-full-src="img/gallery/Jinan/5.jpg" alt="Jinan, China · Photo 5" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Jinan, China · Photo 6">
+                    <img src="img/gallery-thumbnails/Jinan/6.webp" data-full-src="img/gallery/Jinan/6.jpg" alt="Jinan, China · Photo 6" loading="lazy" decoding="async">
+                </button>
+            </div>
+        </section>
+
+        <section class="gallery-location" id="album-tibet">
+            <h2>Tibet, China</h2>
+            <div class="gallery-grid">
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Tibet, China · Photo 1">
+                    <img src="img/gallery-thumbnails/Tibet/1.webp" data-full-src="img/gallery/Tibet/1.jpg" alt="Tibet, China · Photo 1" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Tibet, China · Photo 2">
+                    <img src="img/gallery-thumbnails/Tibet/2.webp" data-album-cover data-full-src="img/gallery/Tibet/2.jpg" alt="Tibet, China · Photo 2" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Tibet, China · Photo 3">
+                    <img src="img/gallery-thumbnails/Tibet/3.webp" data-full-src="img/gallery/Tibet/3.jpeg" alt="Tibet, China · Photo 3" loading="lazy" decoding="async">
+                </button>
+            </div>
+        </section>
+
+        <section class="gallery-location" id="album-maanshan">
+            <h2>Maanshan, China</h2>
+            <div class="gallery-grid">
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Maanshan, China · Photo 1">
+                    <img src="img/gallery-thumbnails/Maanshan/1.webp" data-full-src="img/gallery/Maanshan/1.jpg" alt="Maanshan, China · Photo 1" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Maanshan, China · Photo 2">
+                    <img src="img/gallery-thumbnails/Maanshan/2.webp" data-full-src="img/gallery/Maanshan/2.jpg" alt="Maanshan, China · Photo 2" loading="lazy" decoding="async">
+                </button>
+                <button class="image-open gallery-photo" type="button" aria-label="Enlarge Maanshan, China · Photo 3">
+                    <img src="img/gallery-thumbnails/Maanshan/3.webp" data-full-src="img/gallery/Maanshan/3.jpg" alt="Maanshan, China · Photo 3" loading="lazy" decoding="async">
+                </button>
+            </div>
         </section>
     </main>
 
-    <!-- Modal (Popup) for image -->
-    <div id="imageModal" class="modal">
-        <span class="close" onclick="closeModal()">&times;</span>
-        <img class="modal-content" id="modalImage">
-        <div id="caption"></div>
-    </div>
+    <dialog id="imageModal" class="image-dialog" aria-labelledby="caption">
+        <button class="dialog-close" type="button" aria-label="Close image" autofocus>&times;</button>
+        <img id="modalImage" alt="">
+        <p id="caption"></p>
+    </dialog>
 
     <div id="footer-placeholder"></div>
 

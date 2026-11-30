@@ -23,98 +23,95 @@
 <body>
     <div id="header-placeholder"></div>
 
-    <div class="banner">
-        <img src="img/profile.jpg" alt="Ximeng Tao" class="profile-pic">
-    </div>
-
-    <main>
-        <section id="about">
-            <div class="about-content">
-                <h2>About Me</h2>
-                <p>Howdy everyone! I am Ximeng, and major in Mechanical Engineering.
-                    I got my Bachelor's degree from Shandong University (SDU) in China in 2022. Then I went to Singapore
-                    and got my Master's degree from National University of Singapore (NUS) in 2023, and worked as a
-                    Research Engineer at NUS for a year.
-                    Now I am a PhD student at Texas A&M University (TAMU), advised by Dr. Pandey, and Dr. Filev.</p>
-
-                <div class="about-details">
-                    <div class="interests">
-                        <h3>Interests</h3>
-                        <ul class="custom-list">
-                            <li>Robotics</li>
-                            <li>Autonomous Vehicles</li>
-                            <li>Computer Vision</li>
-                        </ul>
-                        <h3>Habits</h3>
-                        <ul class="custom-list">
-                            <li>Electronics</li>
-                            <li>Programming</li>
-                            <li>Traveling</li>
-                            <!-- <li>Video Games</li> -->
-                        </ul>
-                    </div>
-                    <div class="education">
-                        <h3>Education</h3>
-                        <ul>
-                            <li>
-                                <div class="education-item">
-                                    <img src="img/TAM-Horz-Maroon.jpg" alt="University Icon" class="education-icon">
-                                    <div class="education-text">
-                                        <strong>PhD:</strong> Mechanical Engineering<br>
-                                        2024 - present, College Station, U.S. <br>
-                                        Supervisor: <a href="https://scholar.google.com/citations?hl=en&user=RYeonw0AAAAJ">Dr. Gaurav Pandey</a>, 
-                                        <a href="https://scholar.google.com/citations?hl=en&user=dhZRSRIAAAAJ">Dr. Dimitar Filev</a> <br>
-                                        Texas A&M University
-                                    </div>
-                                </div>
-                            </li>
-                            <li>
-                                <div class="education-item">
-                                    <img src="img/nus_logo_full-horizontal.jpg" alt="University Icon"
-                                        class="education-icon">
-                                    <div class="education-text">
-                                        <strong>MSc:</strong> Mechanical Engineering<br>
-                                        2022 - 2023, Singapore <br>
-                                        Supervisor: <a href="https://scholar.google.com/citations?hl=en&user=qoIuyMoAAAAJ">Dr. Gregory Chirikjian</a> <br>
-                                        National University of Singapore
-                                    </div>
-                                </div>
-                            </li>
-                            <li>
-                                <div class="education-item">
-                                    <img src="img/Shandong_University.gif" alt="University Icon" class="education-icon">
-                                    <div class="education-text">
-                                        <strong>B.E.:</strong> Mechanical Engineering (Mechantronics)<br>
-                                        Supervisor: <a href="https://scholar.google.com/citations?hl=en&user=uL2hW88AAAAJ">Dr. Fuxin Du</a> <br>
-                                        2018 - 2022, Jinan, China <br>
-                                        Shandong University
-                                    </div>
-                                </div>
-                            </li>
-                        </ul>
-                    </div>
+    <main class="home-main" id="main-content">
+        <section class="banner" aria-labelledby="home-title">
+            <div class="banner-inner">
+                <div class="banner-copy">
+                    <p class="eyebrow">Texas A&amp;M University</p>
+                    <h1 id="home-title">Ximeng Tao</h1>
+                    <p class="banner-role">PhD Student in Mechanical Engineering</p>
                 </div>
-
-                <h2>Work Experience</h2>
-                <div class="education-item">
-                    <img src="img/nvidia-logo-horiz-blk-16x9 1.png" alt="NVIDIA Icon" class="education-icon">
-                    <div class="education-text">
-                        <strong>Machine Learning Engineer | Intern</strong> <br>
-                        2026 May - August, Santa Clara, U.S. <br>
-                        NVIDIA
-                    </div>
-                </div>
-                <div class="education-item">
-                    <img src="img/nus_logo_full-horizontal.jpg" alt="University Icon" class="education-icon">
-                    <div class="education-text">
-                        <strong>Research Engineer | Full-time</strong> <br>
-                        2023 - 2024, Singapore <br>
-                        Port Automation Project: electrical and control system design <br>
-                        National University of Singapore
-                    </div>
-                </div>
+                <img src="img/profile.webp" alt="Ximeng Tao by the coast" class="profile-pic" width="626" height="640">
             </div>
         </section>
+
+        <div class="home-content">
+            <section class="about-content" aria-labelledby="about-title">
+                <h2 id="about-title">About Me</h2>
+                <p>Howdy! I’m Ximeng Tao (<span lang="zh">陶檄蒙</span>, <span lang="zh-Latn">Táo Xíméng</span>), a PhD student in Mechanical Engineering at Texas A&amp;M University, advised by Dr. Gaurav Pandey and Dr. Dimitar Filev. I earned my bachelor’s degree at Shandong University and my master’s degree at the National University of Singapore, where I also worked as a research engineer.</p>
+            </section>
+
+            <section class="education" aria-labelledby="education-title">
+                <h2 id="education-title">Education</h2>
+                <ul class="education-list">
+                    <li class="education-entry">
+                        <div class="education-heading">
+                            <img src="img/TAM-Horz-Maroon.jpg" alt="" class="education-icon">
+                            <h3>Texas A&amp;M University</h3>
+                        </div>
+                        <p class="education-degree">PhD · Mechanical Engineering</p>
+                        <p>2024–present · College Station, U.S.</p>
+                        <p>Advisors: <a href="https://scholar.google.com/citations?hl=en&amp;user=RYeonw0AAAAJ">Dr. Gaurav Pandey</a>,
+                            <a href="https://scholar.google.com/citations?hl=en&amp;user=dhZRSRIAAAAJ">Dr. Dimitar Filev</a></p>
+                        <ul class="topic-list" aria-label="PhD research topics">
+                            <li>Autonomous Driving</li>
+                            <li>Multimodal Learning</li>
+                            <li>Large Language Models</li>
+                        </ul>
+                    </li>
+                    <li class="education-entry">
+                        <div class="education-heading">
+                            <img src="img/nus_logo_full-horizontal.jpg" alt="" class="education-icon">
+                            <h3>National University of Singapore</h3>
+                        </div>
+                        <p class="education-degree">MSc · Mechanical Engineering</p>
+                        <p>2022–2023 · Singapore</p>
+                        <p>Advisor: <a href="https://scholar.google.com/citations?hl=en&amp;user=qoIuyMoAAAAJ">Dr. Gregory Chirikjian</a></p>
+                        <ul class="topic-list" aria-label="Research and engineering at NUS">
+                            <li>Humanoid Robotics</li>
+                            <li>Container-Climbing Robot</li>
+                            <li>Motion Control</li>
+                        </ul>
+                    </li>
+                    <li class="education-entry">
+                        <div class="education-heading">
+                            <img src="img/Shandong_University.gif" alt="" class="education-icon">
+                            <h3>Shandong University</h3>
+                        </div>
+                        <p class="education-degree">B.E. · Mechanical Engineering (Mechatronics)</p>
+                        <p>2018–2022 · Jinan, China</p>
+                        <p>Advisor: <a href="https://scholar.google.com/citations?hl=en&amp;user=uL2hW88AAAAJ">Dr. Fuxin Du</a></p>
+                        <ul class="topic-list" aria-label="Undergraduate research topics">
+                            <li>Surgical Robots</li>
+                            <li>Construction Robotics</li>
+                            <li>Embedded Systems</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="work-experience" aria-labelledby="experience-title">
+                <h2 id="experience-title">Work Experience</h2>
+                <div class="experience-list">
+                    <div class="education-item">
+                        <img src="img/nvidia-logo-horiz-blk-16x9 1.png" alt="" class="education-icon">
+                        <div class="education-text">
+                            <strong>Machine Learning Engineer | Intern</strong> <br>
+                            May – August 2026, Santa Clara, U.S. <br>
+                            NVIDIA
+                        </div>
+                    </div>
+                    <div class="education-item">
+                        <img src="img/nus_logo_full-horizontal.jpg" alt="" class="education-icon">
+                        <div class="education-text">
+                            <strong>Research Engineer | Full-time</strong> <br>
+                            2023 - 2024, Singapore <br>
+                            National University of Singapore
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
     </main>
 
     <div id="footer-placeholder"></div>

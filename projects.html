@@ -24,22 +24,24 @@
 <body>
     <div id="header-placeholder"></div>
 
-    <main>
+    <main class="page-content">
+        <h1 class="page-title">Projects</h1>
         <div class="project-content">
-            <h2>Projects</h2>
 
             <section class="project">
                 <div class="image-container">
-                    <span class="arrow left-arrow" onclick="changeImage(-1, 'project17-img')">&#10094;</span>
-                    <img src="img/projects/17/1.png" class="project-img" id="project17-img" onclick="openModal(this)">
-                    <span class="arrow right-arrow" onclick="changeImage(1, 'project17-img')">&#10095;</span>
+                    <button type="button" class="arrow left-arrow" aria-label="Previous project image" onclick="changeImage(-1, 'project17-img')">&#10094;</button>
+                    <button class="image-open project-image-open" type="button" aria-label="Enlarge image for Humanoid Robot Shoes Design and Model-free Self-calibration Methods">
+                        <img src="img/projects/17/1.png" class="project-img" id="project17-img" alt="Humanoid Robot Shoes Design and Model-free Self-calibration Methods" loading="lazy" decoding="async">
+                    </button>
+                    <button type="button" class="arrow right-arrow" aria-label="Next project image" onclick="changeImage(1, 'project17-img')">&#10095;</button>
                 </div>
                 <div class="project-details">
                     <h2>Humanoid Robot Shoes Design and Model-free Self-calibration Methods</h2>
-                    <p>Graduate final year project. This project mainly introduced two primary research:circuit hardware
-                        design and model-free self-calibration(MFSC).</p>
-                    <div class="project-links">
-                        <a href="https://arxiv.org/pdf/2302.14249" target="_blank"><i class="fas fa-file-pdf"></i>
+                    <p>Graduate final year project. This project mainly introduced two primary research: circuit hardware
+                        design and model-free self-calibration (MFSC).</p>
+                    <div class="project-links content-links">
+                        <a href="https://arxiv.org/pdf/2302.14249" target="_blank"><i class="fas fa-file-pdf" aria-hidden="true"></i>
                             PDF</a>
                     </div>
                 </div>
@@ -47,26 +49,30 @@
 
             <section class="project">
                 <div class="image-container">
-                    <span class="arrow left-arrow" onclick="changeImage(-1, 'project16-img')">&#10094;</span>
-                    <img src="img/projects/16/1.png" class="project-img" id="project16-img" onclick="openModal(this)">
-                    <span class="arrow right-arrow" onclick="changeImage(1, 'project16-img')">&#10095;</span>
+                    <button type="button" class="arrow left-arrow" aria-label="Previous project image" onclick="changeImage(-1, 'project16-img')">&#10094;</button>
+                    <button class="image-open project-image-open" type="button" aria-label="Enlarge image for Quadruped robot modeling and simulation">
+                        <img src="img/projects/16/1.png" class="project-img" id="project16-img" alt="Quadruped robot modeling and simulation" loading="lazy" decoding="async">
+                    </button>
+                    <button type="button" class="arrow right-arrow" aria-label="Next project image" onclick="changeImage(1, 'project16-img')">&#10095;</button>
                 </div>
                 <div class="project-details">
                     <h2>Quadruped robot modeling and simulation</h2>
-                    <p>Simulation in MATLAB for quadruped robot kinematics, dynamics, and itrajectory planning.</p>
+                    <p>Simulation in MATLAB for quadruped robot kinematics, dynamics, and trajectory planning.</p>
                 </div>
             </section>
 
             <section class="project">
                 <div class="image-container">
-                    <span class="arrow left-arrow" onclick="changeImage(-1, 'project15-img')">&#10094;</span>
-                    <img src="img/projects/15/1.png" class="project-img" id="project15-img" onclick="openModal(this)">
-                    <span class="arrow right-arrow" onclick="changeImage(1, 'project15-img')">&#10095;</span>
+                    <button type="button" class="arrow left-arrow" aria-label="Previous project image" onclick="changeImage(-1, 'project15-img')">&#10094;</button>
+                    <button class="image-open project-image-open" type="button" aria-label="Enlarge image for Autonomous mobile robot simulation and navigation in ROS and Gazebo">
+                        <img src="img/projects/15/1.png" class="project-img" id="project15-img" alt="Autonomous mobile robot simulation and navigation in ROS and Gazebo" loading="lazy" decoding="async">
+                    </button>
+                    <button type="button" class="arrow right-arrow" aria-label="Next project image" onclick="changeImage(1, 'project15-img')">&#10095;</button>
                 </div>
                 <div class="project-details">
                     <h2>Autonomous mobile robot simulation and navigation in ROS and Gazebo</h2>
                     <p>Implemented SLAM algorithm A-LOAM for mapping, and navigated robot in Gazebo.</p>
-                    <div class="project-links">
+                    <div class="project-links content-links">
                         <a href="https://github.com/SimonTao0831/mobile_final_group12" target="_blank"><i
                                 class="fab fa-github"></i> Code</a>
                     </div>
@@ -75,15 +81,17 @@
 
             <section class="project">
                 <div class="image-container">
-                    <span class="arrow left-arrow" onclick="changeImage(-1, 'project14-img')">&#10094;</span>
-                    <img src="img/projects/14/1.png" class="project-img" id="project14-img" onclick="openModal(this)">
-                    <span class="arrow right-arrow" onclick="changeImage(1, 'project14-img')">&#10095;</span>
+                    <button type="button" class="arrow left-arrow" aria-label="Previous project image" onclick="changeImage(-1, 'project14-img')">&#10094;</button>
+                    <button class="image-open project-image-open" type="button" aria-label="Enlarge image for UR5e modeling and simulation">
+                        <img src="img/projects/14/1.png" class="project-img" id="project14-img" alt="UR5e modeling and simulation" loading="lazy" decoding="async">
+                    </button>
+                    <button type="button" class="arrow right-arrow" aria-label="Next project image" onclick="changeImage(1, 'project14-img')">&#10095;</button>
                 </div>
                 <div class="project-details">
                     <h2>UR5e modeling and simulation</h2>
                     <p>Simulation in MATLAB for robotic arm UR5e trajectory planning without relying on the Robotics
                         System Toolbox.</p>
-                    <div class="project-links">
+                    <div class="project-links content-links">
                         <a href="https://github.com/SimonTao0831/Robot-arm-writes-word" target="_blank"><i
                                 class="fab fa-github"></i> Code</a>
                     </div>
@@ -92,7 +100,9 @@
 
             <section class="project">
                 <div class="image-container">
-                    <img src="img/projects/13/1.png" class="project-img" id="project13-img">
+                    <button class="image-open project-image-open" type="button" aria-label="Enlarge image for A double-layered tunable concentric C-shaped Helmholtz resonators">
+                        <img src="img/projects/13/1.png" class="project-img" id="project13-img" alt="A double-layered tunable concentric C-shaped Helmholtz resonators" loading="lazy" decoding="async">
+                    </button>
                 </div>
                 <div class="project-details">
                     <h2>A double-layered tunable concentric C-shaped Helmholtz resonators</h2>
@@ -103,9 +113,11 @@
 
             <section class="project">
                 <div class="image-container">
-                    <span class="arrow left-arrow" onclick="changeImage(-1, 'project12-img')">&#10094;</span>
-                    <img src="img/projects/12/1.png" class="project-img" id="project12-img" onclick="openModal(this)">
-                    <span class="arrow right-arrow" onclick="changeImage(1, 'project12-img')">&#10095;</span>
+                    <button type="button" class="arrow left-arrow" aria-label="Previous project image" onclick="changeImage(-1, 'project12-img')">&#10094;</button>
+                    <button class="image-open project-image-open" type="button" aria-label="Enlarge image for Curb stone automatic filling machine">
+                        <img src="img/projects/12/1.png" class="project-img" id="project12-img" alt="Curb stone automatic filling machine" loading="lazy" decoding="async">
+                    </button>
+                    <button type="button" class="arrow right-arrow" aria-label="Next project image" onclick="changeImage(1, 'project12-img')">&#10095;</button>
                 </div>
                 <div class="project-details">
                     <h2>Curb stone automatic filling machine</h2>
@@ -116,15 +128,17 @@
 
             <section class="project">
                 <div class="image-container">
-                    <span class="arrow left-arrow" onclick="changeImage(-1, 'project11-img')">&#10094;</span>
-                    <img src="img/projects/11/1.jpg" class="project-img" id="project11-img" onclick="openModal(this)">
-                    <span class="arrow right-arrow" onclick="changeImage(1, 'project11-img')">&#10095;</span>
+                    <button type="button" class="arrow left-arrow" aria-label="Previous project image" onclick="changeImage(-1, 'project11-img')">&#10094;</button>
+                    <button class="image-open project-image-open" type="button" aria-label="Enlarge image for Remote-controlled injection manipulator">
+                        <img src="img/projects/11/1.jpg" class="project-img" id="project11-img" alt="Remote-controlled injection manipulator" loading="lazy" decoding="async">
+                    </button>
+                    <button type="button" class="arrow right-arrow" aria-label="Next project image" onclick="changeImage(1, 'project11-img')">&#10095;</button>
                 </div>
                 <div class="project-details">
                     <h2>Remote-controlled injection manipulator</h2>
                     <p>Designed an upgraded controller board, updated control programs, and calibration device for the
                         Remote-controlled injection manipulator.</p>
-                    <div class="project-links">
+                    <div class="project-links content-links">
                         <a href="https://www.youtube.com/watch?v=mHHF9BGkm94" target="_blank"><i
                                 class="fab fa-youtube"></i> Video</a>
                     </div>
@@ -133,14 +147,16 @@
 
             <section class="project">
                 <div class="image-container">
-                    <span class="arrow left-arrow" onclick="changeImage(-1, 'project10-img')">&#10094;</span>
-                    <img src="img/projects/10/1.jpg" class="project-img" id="project10-img" onclick="openModal(this)">
-                    <span class="arrow right-arrow" onclick="changeImage(1, 'project10-img')">&#10095;</span>
+                    <button type="button" class="arrow left-arrow" aria-label="Previous project image" onclick="changeImage(-1, 'project10-img')">&#10094;</button>
+                    <button class="image-open project-image-open" type="button" aria-label="Enlarge image for Soft PLC and model-based design">
+                        <img src="img/projects/10/1.jpg" class="project-img" id="project10-img" alt="Soft PLC and model-based design" loading="lazy" decoding="async">
+                    </button>
+                    <button type="button" class="arrow right-arrow" aria-label="Next project image" onclick="changeImage(1, 'project10-img')">&#10095;</button>
                 </div>
                 <div class="project-details">
                     <h2>Soft PLC and model-based design</h2>
                     <p>Using Raspberry Pi as soft PLC combined with MATLAB to control the servo motor.</p>
-                    <div class="project-links">
+                    <div class="project-links content-links">
                         <a href="https://github.com/SimonTao0831/TI-C2000-motor-control" target="_blank"><i
                                 class="fab fa-github"></i> Code</a>
                         <a href="https://www.youtube.com/watch?v=X1G_Mc1O-xw" target="_blank"><i
@@ -151,14 +167,16 @@
 
             <section class="project">
                 <div class="image-container">
-                    <span class="arrow left-arrow" onclick="changeImage(-1, 'project9-img')">&#10094;</span>
-                    <img src="img/projects/9/1.jpg" class="project-img" id="project9-img" onclick="openModal(this)">
-                    <span class="arrow right-arrow" onclick="changeImage(1, 'project9-img')">&#10095;</span>
+                    <button type="button" class="arrow left-arrow" aria-label="Previous project image" onclick="changeImage(-1, 'project9-img')">&#10094;</button>
+                    <button class="image-open project-image-open" type="button" aria-label="Enlarge image for Automatic carbon free car">
+                        <img src="img/projects/9/1.jpg" class="project-img" id="project9-img" alt="Automatic carbon free car" loading="lazy" decoding="async">
+                    </button>
+                    <button type="button" class="arrow right-arrow" aria-label="Next project image" onclick="changeImage(1, 'project9-img')">&#10095;</button>
                 </div>
                 <div class="project-details">
                     <h2>Automatic carbon free car</h2>
                     <p>Designed a carbon free car which moved in a O-S trajectory.</p>
-                    <div class="project-links">
+                    <div class="project-links content-links">
                         <a href="https://www.youtube.com/watch?v=qid9N-jwhNI" target="_blank"><i
                                 class="fab fa-youtube"></i> Video</a>
                     </div>
@@ -167,14 +185,16 @@
 
             <section class="project">
                 <div class="image-container">
-                    <span class="arrow left-arrow" onclick="changeImage(-1, 'project8-img')">&#10094;</span>
-                    <img src="img/projects/8/1.png" class="project-img" id="project8-img" onclick="openModal(this)">
-                    <span class="arrow right-arrow" onclick="changeImage(1, 'project8-img')">&#10095;</span>
+                    <button type="button" class="arrow left-arrow" aria-label="Previous project image" onclick="changeImage(-1, 'project8-img')">&#10094;</button>
+                    <button class="image-open project-image-open" type="button" aria-label="Enlarge image for Underactuated robotic arm based on parallelogram mechanism">
+                        <img src="img/projects/8/1.png" class="project-img" id="project8-img" alt="Underactuated robotic arm based on parallelogram mechanism" loading="lazy" decoding="async">
+                    </button>
+                    <button type="button" class="arrow right-arrow" aria-label="Next project image" onclick="changeImage(1, 'project8-img')">&#10095;</button>
                 </div>
                 <div class="project-details">
                     <h2>Underactuated robotic arm based on parallelogram mechanism</h2>
                     <p>Mechanical design, electronics design, and programming for an underactuated robot arm.</p>
-                    <div class="project-links">
+                    <div class="project-links content-links">
                         <a href="https://www.youtube.com/watch?v=WAs9RnRlDuQ" target="_blank"><i
                                 class="fab fa-youtube"></i> Video</a>
                     </div>
@@ -183,15 +203,17 @@
 
             <section class="project">
                 <div class="image-container">
-                    <span class="arrow left-arrow" onclick="changeImage(-1, 'project7-img')">&#10094;</span>
-                    <img src="img/projects/7/1.png" class="project-img" id="project7-img" onclick="openModal(this)">
-                    <span class="arrow right-arrow" onclick="changeImage(1, 'project7-img')">&#10095;</span>
+                    <button type="button" class="arrow left-arrow" aria-label="Previous project image" onclick="changeImage(-1, 'project7-img')">&#10094;</button>
+                    <button class="image-open project-image-open" type="button" aria-label="Enlarge image for Intelligent disinfection vehicle">
+                        <img src="img/projects/7/1.png" class="project-img" id="project7-img" alt="Intelligent disinfection vehicle" loading="lazy" decoding="async">
+                    </button>
+                    <button type="button" class="arrow right-arrow" aria-label="Next project image" onclick="changeImage(1, 'project7-img')">&#10095;</button>
                 </div>
                 <div class="project-details">
                     <h2>Intelligent disinfection vehicle</h2>
                     <p>An intelligent disinfection vehicle detects specific objects through a camera and disinfects
                         them.</p>
-                    <div class="project-links">
+                    <div class="project-links content-links">
                         <a href="https://www.youtube.com/watch?v=XqJmm9nzymU" target="_blank"><i
                                 class="fab fa-youtube"></i> Video</a>
                     </div>
@@ -200,15 +222,17 @@
 
             <section class="project">
                 <div class="image-container">
-                    <span class="arrow left-arrow" onclick="changeImage(-1, 'project6-img')">&#10094;</span>
-                    <img src="img/projects/6/1.png" class="project-img" id="project6-img" onclick="openModal(this)">
-                    <span class="arrow right-arrow" onclick="changeImage(1, 'project6-img')">&#10095;</span>
+                    <button type="button" class="arrow left-arrow" aria-label="Previous project image" onclick="changeImage(-1, 'project6-img')">&#10094;</button>
+                    <button class="image-open project-image-open" type="button" aria-label="Enlarge image for Variable-stiffness continuum surgical robot">
+                        <img src="img/projects/6/1.png" class="project-img" id="project6-img" alt="Variable-stiffness continuum surgical robot" loading="lazy" decoding="async">
+                    </button>
+                    <button type="button" class="arrow right-arrow" aria-label="Next project image" onclick="changeImage(1, 'project6-img')">&#10095;</button>
                 </div>
                 <div class="project-details">
                     <h2>Variable-stiffness continuum surgical robot</h2>
                     <p>Researched in continuum surgical robot, and worked on the method of variable stiffness of the
                         continuum robot.</p>
-                    <div class="project-links">
+                    <div class="project-links content-links">
                         <a href="https://www.youtube.com/watch?v=rTXKFghl5MA" target="_blank"><i
                                 class="fab fa-youtube"></i> Video</a>
                     </div>
@@ -217,7 +241,9 @@
 
             <section class="project">
                 <div class="image-container">
-                    <img src="img/projects/5/1.jpg" alt="Project 2" class="project-img" onclick="openModal(this)">
+                    <button class="image-open project-image-open" type="button" aria-label="Enlarge image for Automatic carbon free car">
+                        <img src="img/projects/5/1.jpg" class="project-img" alt="Automatic carbon free car" loading="lazy" decoding="async">
+                    </button>
                 </div>
                 <div class="project-details">
                     <h2>Automatic carbon free car</h2>
@@ -227,13 +253,15 @@
 
             <section class="project">
                 <div class="image-container">
-                    <img src="img/projects/4/1.jpg" alt="Project 2" class="project-img" onclick="openModal(this)">
+                    <button class="image-open project-image-open" type="button" aria-label="Enlarge image for Variable-stiffness continuum surgical robot">
+                        <img src="img/projects/4/1.jpg" class="project-img" alt="Variable-stiffness continuum surgical robot" loading="lazy" decoding="async">
+                    </button>
                 </div>
                 <div class="project-details">
                     <h2>Variable-stiffness continuum surgical robot</h2>
                     <p>Researched in continuum surgical robot, and worked on the method of variable stiffness of the
                         continuum robot.</p>
-                    <div class="project-links">
+                    <div class="project-links content-links">
                         <a href="https://www.youtube.com/watch?v=YZrrG6nVa9E" target="_blank"><i
                                 class="fab fa-youtube"></i> Video</a>
                     </div>
@@ -242,7 +270,9 @@
 
             <section class="project">
                 <div class="image-container">
-                    <img src="img/projects/3/1.jpg" alt="Project 2" class="project-img" onclick="openModal(this)">
+                    <button class="image-open project-image-open" type="button" aria-label="Enlarge image for Automatic light switch">
+                        <img src="img/projects/3/1.jpg" class="project-img" alt="Automatic light switch" loading="lazy" decoding="async">
+                    </button>
                 </div>
                 <div class="project-details">
                     <h2>Automatic light switch</h2>
@@ -253,7 +283,9 @@
 
             <section class="project">
                 <div class="image-container">
-                    <img src="img/projects/2/1.jpg" alt="Project 2" class="project-img" onclick="openModal(this)">
+                    <button class="image-open project-image-open" type="button" aria-label="Enlarge image for Automatic catch the falling objects device">
+                        <img src="img/projects/2/1.jpg" class="project-img" alt="Automatic catch the falling objects device" loading="lazy" decoding="async">
+                    </button>
                 </div>
                 <div class="project-details">
                     <h2>Automatic catch the falling objects device</h2>
@@ -263,7 +295,9 @@
 
             <section class="project">
                 <div class="image-container">
-                    <img src="img/projects/1/1.jpg" alt="Project 2" class="project-img" onclick="openModal(this)">
+                    <button class="image-open project-image-open" type="button" aria-label="Enlarge image for POV (Persistence of Vision) Display">
+                        <img src="img/projects/1/1.jpg" class="project-img" alt="POV (Persistence of Vision) Display" loading="lazy" decoding="async">
+                    </button>
                 </div>
                 <div class="project-details">
                     <h2>POV (Persistence of Vision) Display</h2>
@@ -274,12 +308,11 @@
         </div>
     </main>
 
-    <!-- Modal (Popup) for image -->
-    <div id="imageModal" class="modal">
-        <span class="close" onclick="closeModal()">&times;</span>
-        <img class="modal-content" id="modalImage">
-        <div id="caption"></div>
-    </div>
+    <dialog id="imageModal" class="image-dialog" aria-labelledby="caption">
+        <button class="dialog-close" type="button" aria-label="Close image" autofocus>&times;</button>
+        <img id="modalImage" alt="">
+        <p id="caption"></p>
+    </dialog>
 
     <div id="footer-placeholder"></div>
 

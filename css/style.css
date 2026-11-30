@@ -1,272 +1,479 @@
-html, body {
-    height: 100%;
-    margin: 0;
-    padding: 0;
-    min-width: 320px;
-    box-sizing: border-box;
-    font-family: Arial, sans-serif;
-    line-height: 1.6;
-    background-color: #FFFFFF;
-    display: flex; /* Apply Flexbox to the body */
-    flex-direction: column; /* Arrange children in a column */
+:root {
+    color-scheme: light;
+    --maroon: #500000;
+    --maroon-dark: #390b10;
+    --accent: #76252d;
+    --ink: #2c2021;
+    --muted: #62575a;
+    --paper: #faf7f4;
+    --line: #e1d6d1;
+    --white: #fff;
+    --heading-font: Georgia, "Times New Roman", serif;
+    --content-width: 72rem;
+    --gutter: clamp(1rem, 4vw, 2.5rem);
 }
 
-.container {
-    width: 100%;
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 1rem/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+main {
+    flex: 1;
+}
+
+img {
+    display: block;
     max-width: 100%;
 }
 
-header {
-    display: flex; /* 使用 Flexbox 布局 */
-    justify-content: space-between; /* 左右分布，空间均匀 */
-    align-items: center; /* 垂直居中对齐 */
-    background-color: #500000;
-    color: #FFFFFF;
-    padding: 1rem 2rem; /* 添加一些内边距 */
-    border-bottom: 2px solid #ccc;
+a {
+    color: var(--accent);
+    text-underline-offset: 0.2em;
 }
 
-header h1 {
-    margin: 0; /* 去掉默认的 margin */
+a:hover {
+    color: var(--maroon-dark);
 }
 
-header h1 a {
-    cursor: pointer; /* 鼠标变为手形 */
-    transition: color 0.3s ease; /* 添加颜色渐变效果 */
-    text-decoration: none;
-    color: #f4f4f4;
+:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
 }
 
-header h1 a:hover {
-    color: #EF7C00; /* 鼠标悬停时改变颜色 */
+h1, h2 {
+    margin: 0 0 0.7em;
+    font-family: var(--heading-font);
+    font-weight: 500;
+    line-height: 1.12;
+    letter-spacing: -0.035em;
 }
 
-header nav a {
-    font-size: 1.3rem;
-    margin: 0 15px; /* 给导航链接添加水平间距 */
-    text-decoration: none;
-    color: #f4f4f4;
+h2 {
+    font-size: clamp(1.85rem, 3.3vw, 2.5rem);
 }
 
-header nav a:hover {
-    text-decoration: underline;
+h3 {
+    line-height: 1.35;
 }
 
-/* --------------------------------------------- */
+.site-header {
+    background: var(--maroon);
+    color: var(--white);
+}
 
-main {
+.site-header-inner, .banner-inner, .home-content, .page-content {
+    width: min(calc(100% - 2 * var(--gutter)), var(--content-width));
+    margin-inline: auto;
+}
+
+.site-header-inner {
     display: flex;
-    justify-content: center; /* Center content horizontally */
-    padding: 2rem;
-    flex: 1; /* Allow the main section to take up remaining space */
+    justify-content: space-between;
+    align-items: center;
+    min-height: 4.75rem;
+    gap: 0.5rem 2rem;
+    padding-block: 0.5rem;
 }
 
-section {
-    width: 100%; /* Make section width 100% of its container */
-    max-width: 900px; /* Ensure it doesn't exceed 900px */
-    text-align: center;
+.site-name {
+    font-family: var(--heading-font);
+    font-size: 1.5rem;
+    line-height: 1.2;
+    white-space: nowrap;
 }
 
-/* --------------------------------------------- */
+.site-name span {
+    margin-inline-start: 0.35rem;
+    color: #f0cdc9;
+    font: 400 1rem/1.4 "Songti SC", "Noto Serif CJK SC", "Noto Serif SC", SimSun, serif;
+    letter-spacing: 0.08em;
+}
+
+.site-header a, footer a {
+    color: var(--white);
+    text-decoration: none;
+}
+
+.site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.15rem 0.4rem;
+}
+
+.site-nav a {
+    display: block;
+    padding: 0.42rem 0.66rem;
+    border-radius: 0.35rem;
+    color: #fff0ee;
+    font-size: 0.91rem;
+    font-weight: 550;
+}
+
+.site-nav a:hover, .site-nav a[aria-current="page"] {
+    background: #ffffff22;
+    color: var(--white);
+}
+
 .banner {
-    display: flex;
-    flex-direction: column; /* Stack elements vertically */
-    justify-content: center; /* Center content vertically */
-    align-items: center; /* Center content horizontally */
-    width: 100%;
-    height: 300px;
-    background: url(../img/background.jpg) no-repeat center center;
+    background-color: var(--maroon-dark);
+    background-image: linear-gradient(90deg, #251217f2 0%, #342024dc 29%, #38262988 58%, #32201940 100%), url("../img/background.webp");
+    background-position: center, center 54%;
     background-size: cover;
+    color: var(--white);
+}
+
+.banner-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: clamp(1.5rem, 6vw, 5rem);
+    min-height: clamp(20rem, 29vw, 24rem);
+    padding-block: clamp(1.75rem, 4vw, 3rem);
+    padding-inline-end: clamp(0rem, 5vw, 4rem);
+}
+
+.eyebrow {
+    margin: 0 0 0.7rem;
+    color: #f3d9d4;
+    font-size: 0.88rem;
+    font-weight: 650;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+}
+
+.banner h1 {
+    margin: 0;
+    font-size: clamp(2.75rem, 6vw, 5rem);
+}
+
+.banner-role {
+    margin: 0.55rem 0 0;
+    font-size: clamp(1rem, 1.7vw, 1.25rem);
+    color: #fff4f0;
 }
 
 .profile-pic {
-    height: 80%; /* Set the avatar size */
-    border-radius: 50%; /* Make the avatar circular */
-    object-fit: cover; /* Ensure the image maintains aspect ratio and fills the space */
+    width: clamp(8.5rem, 20vw, 15rem);
+    height: auto;
+    aspect-ratio: 1;
+    border: 0.3rem solid #fff9f1;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 1rem 3rem #2614155e;
 }
 
-h1 {
-    margin-top: 0.5rem; /* Add spacing between the avatar and the name */
-    font-size: 1.5rem; /* Set the name font size */
-    color: white; /* Adjust text color based on background */
+.page-content {
+    padding-block: clamp(2.5rem, 5vw, 4.5rem);
 }
 
-/* --------------------------------------------- */
-.about-content {
-    text-align: left;
+.home-content {
+    padding-block: clamp(1.75rem, 3.5vw, 3rem);
 }
 
-.about-content h2 {
-    margin-top: 0;
+.home-content h2 {
+    margin-bottom: 0.55em;
+    font-size: clamp(1.75rem, 2.55vw, 2.125rem);
+}
+
+.home-content > section + section {
+    margin-top: clamp(1.6rem, 3vw, 2.5rem);
 }
 
 .about-content p {
-    font-size: 1.2rem; /* 设置 About Me 内容的字体大小 */
-}
-
-.about-details {
-    display: flex;
-    gap: 2rem; /* 控制左右部分的间距 */
-    margin-bottom: 1rem;
-}
-
-/* --------------------------------------------- */
-.interests, .education {
-    flex: 1; /* Both take equal space by default */
-}
-
-.education {
-    flex: 2; /* Give education section more space */
-}
-
-.interests h3, .education h3 {
-    font-size: 1.2rem;
-    margin-bottom: 0.5rem;
-}
-
-.interests ul, .education ul {
-    list-style: none;
-    padding: 0;
     margin: 0;
+    max-width: 78ch;
 }
 
-.interests ul li, .education ul li {
-    font-size: 1rem;
-    margin-bottom: 0.5rem;
+.topic-list, .education-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.education-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.7rem clamp(1rem, 3vw, 2rem);
+}
+
+.education-entry {
+    padding-top: 0.7rem;
+    border-top: 1px solid var(--line);
+}
+
+.education-heading {
+    display: grid;
+    grid-template-columns: 4.3rem minmax(0, 1fr);
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 0.45rem;
+}
+
+.education-heading .education-icon {
+    height: 2.6rem;
+    padding: 0.2rem;
+}
+
+.education-heading h3 {
+    margin: 0;
+    font-size: clamp(1.1875rem, 1rem + 0.35vw, 1.3125rem);
+    line-height: 1.25;
+}
+
+.education-entry p {
+    margin: 0;
+    color: var(--muted);
+    line-height: 1.55;
+}
+
+.education-entry .education-degree {
+    color: var(--ink);
+    font-weight: 600;
+}
+
+.topic-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 0.35rem;
+    margin-top: 0.55rem;
+}
+
+.topic-list li {
+    padding: 0.1rem 0.5rem;
+    border: 1px solid var(--line);
+    border-radius: 1rem;
+    color: var(--maroon-dark);
+    font-size: 0.9rem;
 }
 
 .education-item {
-    display: flex; /* 启用 Flexbox 布局 */
-    align-items: center; /* 垂直居中对齐 */
-    margin-bottom: 10px; /* 列表项之间的间距 */
+    display: grid;
+    grid-template-columns: clamp(4.5rem, 10vw, 7.25rem) minmax(0, 1fr);
+    align-items: start;
+    gap: clamp(0.65rem, 1.8vw, 1.4rem);
+    padding: 0.95rem 0;
+    border-top: 1px solid var(--line);
 }
 
 .education-icon {
-    width: 150px;  /* 图标宽度 */
-    /* height: 100%; 图标高度 */
-    margin-right: 10px; /* 图标与文字之间的间距 */
+    width: 100%;
+    height: 3.65rem;
+    padding: 0.4rem;
+    border: 1px solid var(--line);
+    border-radius: 0.4rem;
+    background: var(--white);
+    object-fit: contain;
 }
 
 .education-text {
-    font-size: 1rem; /* 设置文字大小 */
+    color: var(--muted);
 }
 
-.custom-list {
-    list-style: none; /* 移除默认的列表样式 */
-    padding: 0; /* 去掉默认的内边距 */
-    margin: 0; /* 去掉默认的外边距 */
+.education-text strong {
+    color: var(--ink);
 }
 
-.custom-list li {
-    position: relative; /* 为 ::before 定位提供基础 */
-    padding-left: 1.5rem; /* 给文本留出空间 */
-    line-height: 1.5/* 设置行高以提高可读性 */
+.experience-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 clamp(1.5rem, 6vw, 5rem);
 }
 
-.custom-list li::before {
-    content: ''; /* 定义伪元素 */
-    position: absolute; /* 绝对定位到列表项 */
-    left: 0; /* 靠左边对齐 */
-    top: 50%; /* 垂直居中 */
-    transform: translateY(-50%); /* 修正垂直居中 */
-    width: 6px; /* 圆点宽度 */
-    height: 6px; /* 圆点高度 */
-    background-color: black; /* 圆点颜色 */
-    border-radius: 50%; /* 圆形 */
+.page-title {
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 0.35em;
+    margin-bottom: 0.65em;
+    font-size: clamp(3rem, 7vw, 5.4rem);
 }
 
-/* --------------------------------------------- */
+.content-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.9rem;
+}
+
+.content-links a {
+    display: inline-flex;
+    gap: 0.45rem;
+    align-items: center;
+    padding: 0.25rem 0.65rem;
+    border: 1px solid var(--line);
+    border-radius: 0.35rem;
+    font-size: 0.94rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.content-links a:hover {
+    background: #f1e5e2;
+}
+
 footer {
-    background-color: #500000; /* Footer background color */
-    padding: 20px; /* Inner spacing for the footer */
-    text-align: center; /* Center align text and content */
-    border-top: 2px solid #ccc; /* Add a border on top of the footer */
+    padding: 1.6rem var(--gutter);
+    background: var(--maroon);
+    color: #f0d5d1;
+    text-align: center;
 }
 
 footer .social-links {
-    margin-bottom: 10px; /* Space between social links and footer text */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.25rem 1.35rem;
 }
 
-footer .social-links a {
-    margin: 0 10px; /* Space between each social link */
-    text-decoration: none; /* Remove underline from links */
-    transition: color 0.3s ease;
-    color: #f4f4f4; /* Link text color */
-}
-
-footer .social-links a:hover {
-    color: #EF7C00; /* Change color on hover */
+footer a:hover {
+    text-decoration: underline;
 }
 
 footer p {
-    margin: 0; /* Remove margin around the footer text */
-    font-size: 0.9em; /* Slightly smaller text size */
-    color: #666; /* Footer text color */
+    margin: 0.55rem 0 0;
+    font-size: 0.9rem;
 }
 
-/* --------------------------------------------- */
-/* 媒体查询 (适配手机) */
-@media (max-width: 768px) {
-    header {
-        flex-direction: column; /* 让导航垂直排列 */
-        align-items: center; /* 将所有内容居中显示 */
-        justify-content: center; /* 居中内容 */
+@media (max-width: 48rem) {
+    .site-header-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        padding-block: 0.7rem;
     }
 
-    header nav {
-        justify-content: center;
+    .site-nav {
+        margin-inline-start: -0.45rem;
+        gap: 0.1rem;
+    }
+
+    .site-nav a {
+        padding-inline: 0.45rem;
+    }
+
+    .experience-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 53rem) {
+    .education-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 36rem) {
+    .site-nav {
         width: 100%;
+        justify-content: space-between;
+        margin-inline-start: 0;
+    }
+
+    .site-nav a {
+        padding-inline: 0.25rem;
+        font-size: 0.875rem;
+    }
+
+    .banner {
+        background-image: linear-gradient(180deg, #26151b75, #26151bed 83%), url("../img/background.webp");
+    }
+
+    .banner-inner {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        align-content: center;
+        gap: 0.85rem;
+        min-height: 17.5rem;
+        padding-block: 1.5rem;
+        padding-inline-end: 0;
         text-align: center;
     }
 
-    header nav a {
-        font-size: 1.2rem;
-        margin: 0 10px;
-    }
-
-    header h1 {
-        font-size: 1.6rem;
-        margin-bottom: 10px;
-    }
-
-    .banner {
-        height: 200px;
-    }
-
-    .about-details {
-        flex-direction: column; /* 垂直排列 */
-        gap: 1rem;
-    }
-
-    .interests, .education {
-        flex: none; /* 取消平分宽度，改为自动调整 */
+    .profile-pic {
+        grid-row: 1;
     }
 }
 
-/* 手机端优化 */
-@media (max-width: 480px) {
-    body {
-        padding: 0 1rem;
+@media (max-width: 22rem) {
+    .site-header-inner {
+        width: calc(100% - 1rem);
     }
 
-    header h1 {
-        font-size: 1.2rem;
+    .site-nav {
+        gap: 0;
     }
 
-    header nav a {
-        font-size: 0.9rem;
-        margin: 0 5px;
+    .site-nav a {
+        padding-inline: 0;
     }
+}
 
-    .about-content h2 {
-        font-size: 1.2rem;
-    }
+.image-open {
+    display: block;
+    border: 0;
+    cursor: zoom-in;
+}
 
-    .about-content p {
-        font-size: 0.9rem;
-    }
+.image-open:focus-visible {
+    outline: 2px solid var(--maroon);
+    outline-offset: -4px;
+}
 
-    .banner {
-        height: 200px;
-    }
+.image-open:hover img {
+    filter: brightness(0.92);
+}
+
+.image-dialog {
+    max-width: calc(100% - 1.5rem);
+    max-height: calc(100% - 1.5rem);
+    padding: 3.15rem 0.85rem 0.75rem;
+    border: 1px solid #ffffff42;
+    border-radius: 0.55rem;
+    background: #281d20;
+    color: var(--white);
+    text-align: center;
+}
+
+.image-dialog::backdrop {
+    background: #1d1115dc;
+}
+
+.image-dialog img {
+    width: auto;
+    height: auto;
+    max-height: 76vh;
+    margin-inline: auto;
+    object-fit: contain;
+}
+
+.image-dialog p {
+    margin: 0.55rem 0 0;
+}
+
+.dialog-close {
+    position: absolute;
+    top: 0.25rem;
+    right: 0.45rem;
+    width: 2.65rem;
+    height: 2.65rem;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+    font-size: 1.75rem;
+    line-height: 1;
+}
+
+.dialog-close:hover {
+    background: #ffffff22;
 }
